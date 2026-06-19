@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+    <title>todo-app</title>
+</head>
+<body>
+    <div class="notebook">
+        <div class="header">
+            <h1>To-Do List</h1>
+            <span class="clear">clear</span>
+        </div>
+        <ul class="todo-list">
+        </ul>
+        <div class="input-wrapper">
+            <li></li>
+            <input type="text" id="input" placeholder="Add your task">
+        </div>
+        <div class="red-line"></div>
+        <div class="settings-icon">
+            <img src="https://cdn-icons-png.flaticon.com/512/59/59783.png" alt="">
+        </div>
+    </div>
+    <div class="settings-wrapper">
+        <h1>Settings</h1>
+        <div class="change">
+            <span id="backgroundLeft">&lt;</span>
+            <p id="backgroundName">School Desk</p>
+            <span id="backgroundRight" >&gt;</span>
+        </div>
+        <div class="change">
+            <span id="listStyleLeft">&lt;</span>
+            <p id="listStyleName">Dot</p>
+            <span id="listStyleRight">&gt;</span>
+        </div>
+        <b id="closeSettings">Close</b>
+    </div>
+    <div class="blur"></div>
+</body>
+</html>
